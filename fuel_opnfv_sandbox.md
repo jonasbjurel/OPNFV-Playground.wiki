@@ -10,7 +10,10 @@ RAM and 1TB disk.
 
 ## Youtube demonstration:
 [Part 1](https://www.youtube.com/watch?v=ppnUiiRZNgQ&feature=youtube_gdata)
+
 [Part 2](https://www.youtube.com/watch?v=hl2fjBu_JiA&feature=youtube_gdata)
+
+[Part 3](https://www.youtube.com/watch?v=GOJyJSD6WIw&feature=youtube_gdata)
 
 ## Project facts:
 **Project name:** Simple standalone OPNFV CI engine for Fuel and other OPNFV installers.
