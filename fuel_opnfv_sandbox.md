@@ -9,6 +9,9 @@ RAM and 1TB GByte disk.
 [Howto presentation](https://www.dropbox.com/s/d6rwdf6dmcablfw/Developer-pipeline.pdf?dl=0)
 
 ## Youtube demonstration:
+[Part 1](https://www.youtube.com/watch?v=ppnUiiRZNgQ&feature=youtube_gdata)
+
+
 
 ## Project facts:
 **Project name:** Simple standalone OPNFV CI engine for Fuel and other OPNFV installers.
@@ -37,4 +40,5 @@ RAM and 1TB GByte disk.
 ## Roadmap:
 In general synchronized with OPNFV release cadence.
 
-* R1: September-October 2015 (Synchronized with OPNFV Arno SR1)
+* R1: September-October 2015 (Synchronized with OPNFV Arno SR1 release)
+* R2: Feb-Mar 2016 (Synchronized with OPNFV Brahmaputra release)
