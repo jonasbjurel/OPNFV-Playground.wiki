@@ -2,7 +2,6 @@
 **Question:** What is required to run the pipe-line?
 
 **Answer:** No straight answers can be provided as of yet: Ubuntu 14.04, a machine with 16 hyper-threads, 32GB RAM, 2TB (1TB will do if you tidy the "artifact" directory frequently.
- 
 
 **Question:** Why isn’t the Developer’s CI-pipeline part of the OPNFV repositories?
 
