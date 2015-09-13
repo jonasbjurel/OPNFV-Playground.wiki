@@ -12,18 +12,29 @@ RAM and 1TB GByte disk.
 
 ## Project facts:
 **Project name:** Simple standalone OPNFV CI engine for Fuel and other OPNFV installers.
+
 **git-repo:** github.com:jonasbjurel/OPNFV-Playground
+
 **IRC:**-
+
 **Project lead (email/github id):** jonasbjurel@hotmail.com/jonasbjurel
+
 **Collaborators (email/github id):**
+
 * jonasbjurel@hotmail.com/jonasbjurel
 * stefan.k.berg@ericsson.com/consultron 
 * szilard.cserey@ericsson.com/szilardcserey
 * daniel.smith@ericsson.com/lmcdasm 
 * jose.lausuch@ericsson.com/joselausuch
+
 **Project status:** Non official/non commercial/non sponsored
+
 **Releases:** Not released
+
+## Q&A
+[here](https://github.com/jonasbjurel/OPNFV-Playground/wiki/fuel_opnfv_sandbox/qa)
 
 ## Roadmap:
 In general synchronized with OPNFV release cadence.
-R1: September-October 2015 (Synchronized with OPNFV Arno SR1)
+
+* R1: September-October 2015 (Synchronized with OPNFV Arno SR1)
