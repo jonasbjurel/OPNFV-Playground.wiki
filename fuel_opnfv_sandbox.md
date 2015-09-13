@@ -2,8 +2,8 @@
 
 ## Brief project description:
 This is a lightweight CI-engine (build-/deploy-/verify-engine) for [Fuel@OPNFV](https://wiki.opnfv.org/get_started/fuel_status).
-It works on a Ubuntu 14.04 server/desktop with at least 16 hyper-threads, 32 GByte of 
-RAM and 1TB GByte disk.
+It requires an Ubuntu 14.04 server/desktop with at least 16 hyper-threads, 32 GByte of 
+RAM and 1TB disk.
 
 ## Howto:
 [Howto presentation](https://www.dropbox.com/s/d6rwdf6dmcablfw/Developer-pipeline.pdf?dl=0)
@@ -11,13 +11,12 @@ RAM and 1TB GByte disk.
 ## Youtube demonstration:
 [Part 1](https://www.youtube.com/watch?v=ppnUiiRZNgQ&feature=youtube_gdata)
 
-
 ## Project facts:
 **Project name:** Simple standalone OPNFV CI engine for Fuel and other OPNFV installers.
 
 **git-repo:** github.com:jonasbjurel/OPNFV-Playground
 
-**IRC:**-
+**IRC:** - (No project meetings as of now - we still communicate through github issues and commits) 
 
 **Project lead (email/github id):** jonasbjurel@hotmail.com/jonasbjurel
 
