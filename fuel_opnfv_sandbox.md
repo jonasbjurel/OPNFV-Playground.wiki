@@ -36,7 +36,7 @@ RAM and 1TB disk.
 You will find the Q&A session [here](https://github.com/jonasbjurel/OPNFV-Playground/wiki/fuel_opnfv_sandbox/qa)
 
 ## Howto report issues, or express whiches:
-You can report any issues you experience-, or whiches on what you wan to see next - [here](https://github.com/jonasbjurel/OPNFV-Playground/issues), but remember that this is a entirely unsponsored open-source project, and the priorities are set by those who dedicate their spare time on this project, and if you can - why not contribute the fix your self?
+You can report any issues you experience-, or whiches on what you wan to see next - [here](https://github.com/jonasbjurel/OPNFV-Playground/issues), but remember that this is a entirely un-sponsored open-source project, and the priorities are set by those who dedicate their spare time on this project, and if you can - why not contribute the fix your self?
 
 ## How to contribute:
 You'll find the procedures on how to contribute or how to become a collaborator in the [ONBOARDING.rst](https://github.com/jonasbjurel/OPNFV-Playground/blob/master/ci_fuel_opnfv/ONBOARDING.rst) file.
