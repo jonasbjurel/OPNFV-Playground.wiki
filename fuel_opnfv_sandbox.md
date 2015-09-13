@@ -37,7 +37,7 @@ RAM and 1TB disk.
 **Releases:** Not released
 
 ## Q&A
-You will find the Q&A session [here](https://github.com/jonasbjurel/OPNFV-Playground/wiki/fuel_opnfv_sandbox/qa)
+You will find the Q&A session [here](https://github.com/jonasbjurel/OPNFV-Playground/wiki/qa)
 
 ## Howto report issues, or express whiches:
 You can report any issues you experience-, or whiches on what you wan to see next - [here](https://github.com/jonasbjurel/OPNFV-Playground/issues), but remember that this is a entirely un-sponsored open-source project, and the priorities are set by those who dedicate their spare time on this project, and if you can - why not contribute the fix your self?
