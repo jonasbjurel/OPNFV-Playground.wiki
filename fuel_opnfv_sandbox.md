@@ -36,6 +36,9 @@ RAM and 1TB GByte disk.
 ## Q&A
 You will find the Q&A session [here](https://github.com/jonasbjurel/OPNFV-Playground/wiki/fuel_opnfv_sandbox/qa)
 
+## How to contribute:
+You'll find the procedures on how to contribute or how to become a collaborator in the [ONBOARDING.rst](https://github.com/jonasbjurel/OPNFV-Playground/blob/master/ci_fuel_opnfv/ONBOARDING.rst) file.
+
 ## Roadmap:
 In general synchronized with OPNFV release cadence.
 
@@ -43,3 +46,6 @@ In general synchronized with OPNFV release cadence.
 * R2: Feb-Mar 2016 (Synchronized with OPNFV Brahmaputra release)
 
 An indication of road-map items can be found [here](https://github.com/jonasbjurel/OPNFV-Playground/issues).
+
+## Licence
+Licence terms for this project and the repository content of this project-, but excluding any and all references from this project (in text, automated by programatic code, or otherwise) can be found in the [LICENCE.rst](https://github.com/jonasbjurel/OPNFV-Playground/blob/master/ci_fuel_opnfv/ONBOARDING.rst) file.
