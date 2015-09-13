@@ -8,9 +8,11 @@
 **Answer:** It is not part of OPNFV deliverables and don’t want to compete with the OPNFV CI-engine release artifact.
 
 **Question:** What is the licensing conditions for this pipeline?
+
 **Answer:** Apache 2.0/Creative Commons 2.0
 
 **Question:** Why isn’t Yardstick part of the test-pipeline?
+
 **Answer:** From B-release and onwards it will be included – help wanted!
 
 **Question:** The dashboard is somewhat flakey why is that?
