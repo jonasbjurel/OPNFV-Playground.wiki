@@ -34,7 +34,7 @@ RAM and 1TB GByte disk.
 **Releases:** Not released
 
 ## Q&A
-[here](https://github.com/jonasbjurel/OPNFV-Playground/wiki/fuel_opnfv_sandbox/qa)
+You will find the Q&A session [here](https://github.com/jonasbjurel/OPNFV-Playground/wiki/fuel_opnfv_sandbox/qa)
 
 ## Roadmap:
 In general synchronized with OPNFV release cadence.
