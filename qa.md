@@ -18,7 +18,7 @@
 **Question:** The dashboard is somewhat flakey why is that?
 
 **Answer:** It is still early and experimental and needs more work – will not make the Arno/SR1 release
-
+
 **Question:** The dashboard requires apache2 to run as <your user> (security flaw), will that change?
 
 **Answer:** YES, and soon – in mean time, limit web-access to local host!
