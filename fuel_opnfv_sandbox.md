@@ -36,11 +36,17 @@ RAM and 1TB GByte disk.
 ## Q&A
 You will find the Q&A session [here](https://github.com/jonasbjurel/OPNFV-Playground/wiki/fuel_opnfv_sandbox/qa)
 
+## Howto report issues, or express whiches:
+You can report any issues you experience-, or whiches on what you wan to see next - [here](https://github.com/jonasbjurel/OPNFV-Playground/issues), but remember that this is a entirely unsponsored open-source project, and the priorities are set by those who dedicate their spare time on this project, and if you can - why not contribute the fix your self?
+
 ## How to contribute:
 You'll find the procedures on how to contribute or how to become a collaborator in the [ONBOARDING.rst](https://github.com/jonasbjurel/OPNFV-Playground/blob/master/ci_fuel_opnfv/ONBOARDING.rst) file.
+General github guidelines on contribution/fork/pull-request can be found here:
+* [Fork manual](https://help.github.com/articles/fork-a-repo/)
+* [Pull-request manual](https://help.github.com/articles/using-pull-requests/)
 
 ## Roadmap:
-In general synchronized with OPNFV release cadence.
+The roadmap will generally be synchronized with OPNFV release cadence (+/- 4 weeks).
 
 * R1: September-October 2015 (Synchronized with OPNFV Arno SR1 release)
 * R2: Feb-Mar 2016 (Synchronized with OPNFV Brahmaputra release)
@@ -48,4 +54,4 @@ In general synchronized with OPNFV release cadence.
 An indication of road-map items can be found [here](https://github.com/jonasbjurel/OPNFV-Playground/issues).
 
 ## Licence
-Licence terms for this project and the repository content of this project-, but excluding any and all references from this project (in text, automated by programatic code, or otherwise) can be found in the [LICENCE.rst](https://github.com/jonasbjurel/OPNFV-Playground/blob/master/ci_fuel_opnfv/ONBOARDING.rst) file.
+Licence terms for this project/repository, but excluding any and all references from this project (in text, automated by programatic code, or otherwise) can be found in the [LICENCE.rst](https://github.com/jonasbjurel/OPNFV-Playground/blob/master/ci_fuel_opnfv/ONBOARDING.rst) file.
