@@ -42,4 +42,4 @@ In general synchronized with OPNFV release cadence.
 * R1: September-October 2015 (Synchronized with OPNFV Arno SR1 release)
 * R2: Feb-Mar 2016 (Synchronized with OPNFV Brahmaputra release)
 
-Indication of road-map items can be found [here](https://github.com/jonasbjurel/OPNFV-Playground/issues).
+An indication of road-map items can be found [here](https://github.com/jonasbjurel/OPNFV-Playground/issues).
