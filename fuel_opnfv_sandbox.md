@@ -1,7 +1,7 @@
 # Fuel@OPNFV developers pipeline
 
 ## Brief project description:
-This is a lightweight CI-engine (build-/deploy-/verify-engine) for [Fuel@OPNFV](https://wiki.opnfv.org/get_started/fuel_status).
+This is a lightweight CI-engine (build-/deploy-/verify- engine) for [Fuel@OPNFV](https://wiki.opnfv.org/get_started/fuel_status).
 It requires an Ubuntu 14.04 server/desktop with at least 16 hyper-threads, 32 GByte of 
 RAM and 1TB disk.
 
