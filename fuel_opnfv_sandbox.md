@@ -10,7 +10,7 @@ RAM and 1TB disk.
 
 Waiting for rebase needed for Stable/Arno/SR1
 
-Watch the status on pull request: https://github.com/jonasbjurel/OPNFV-Playground/pull/43
+Watch the status on pull request: https://github.com/jonasbjurel/OPNFV-Playground/pull/43 which intends to solve this blocking issue!
 
 You should however be able to run the Arno/SR0 tag. 
 
