@@ -6,13 +6,11 @@ It requires an Ubuntu 14.04 server/desktop with at least 16 hyper-threads, 32 GB
 RAM and 1TB disk.
 
 ## Status
-**Current status is: BROKEN!**
+**Current status is: FIXED - PENDING CONFIRMATION**
 
-Waiting for rebase needed for Stable/Arno/SR1
+Waiting for confirmation : merged pull request: https://github.com/jonasbjurel/OPNFV-Playground/pull/43 
 
-Watch the status on pull request: https://github.com/jonasbjurel/OPNFV-Playground/pull/43 which intends to solve this blocking issue!
-
-You should however be able to run the Arno/SR0 tag. 
+You should however always be able to run the Arno/SR0 tag. 
 
 ## Howto:
 [Howto presentation](https://www.dropbox.com/s/d6rwdf6dmcablfw/Developer-pipeline.pdf?dl=0)
