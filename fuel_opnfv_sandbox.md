@@ -3,7 +3,14 @@
 ## Brief project description:
 This is a lightweight CI-engine (build-/deploy-/verify- engine) for [Fuel@OPNFV](https://wiki.opnfv.org/get_started/fuel_status).
 It requires an Ubuntu 14.04 server/desktop with at least 16 hyper-threads, 32 GByte of 
-RAM and 1TB disk.
+RAM and 1TB disk.'
+
+## Status
+Current status is: BROKEN!
+
+Waiting for rebase needed for Stable/Arno/SR1
+
+You should however be able to run the Arno/SR0 tag. 
 
 ## Howto:
 [Howto presentation](https://www.dropbox.com/s/d6rwdf6dmcablfw/Developer-pipeline.pdf?dl=0)
