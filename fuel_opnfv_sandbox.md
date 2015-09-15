@@ -6,7 +6,7 @@ It requires an Ubuntu 14.04 server/desktop with at least 16 hyper-threads, 32 GB
 RAM and 1TB disk.'
 
 ## Status
-Current status is: BROKEN!
+**Current status is: BROKEN!**
 
 Waiting for rebase needed for Stable/Arno/SR1
 
