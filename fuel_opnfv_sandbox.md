@@ -6,6 +6,10 @@ It requires an Ubuntu 14.04 server/desktop with at least 16 hyper-threads, 32 GB
 RAM and 1TB disk.
 
 ## Status
+**We Are approaching the 1.0 release**
+* Stable/1.0 branch has been created - Only 1.0/Arno SR1 reported bugs gets cherry-picked to this branch after having been verified on master.
+* 1.0 release is scheduled for Mid October (2-3 weeks after the OPNFV Arno SR1 release)
+
 **Current status is: FIXED - PENDING CONFIRMATION**
 
 Waiting for confirmation : merged pull request: https://github.com/jonasbjurel/OPNFV-Playground/pull/43 
@@ -50,6 +54,7 @@ You should however always be able to run the Arno/SR0 tag.
 **Project status:** Non official/non commercial/non sponsored
 
 **Releases:** Not released
+1.0 release is scheduled for Mid October 2015 (2-3 weeks after the OPNFV Arno SR1 release)
 
 ## Q&A
 You will find the Q&A session [here](https://github.com/jonasbjurel/OPNFV-Playground/wiki/qa)
@@ -65,11 +70,12 @@ General github guidelines on contribution/fork/pull-request can be found here:
 
 ## Roadmap:
 The roadmap will generally be synchronized with OPNFV release cadence (+/- 4 weeks).
+* 1.0 release is scheduled for Mid October 2015 (2-3 weeks after the OPNFV Arno SR1 release)
+* 1.1 Service release is scheduled for End November 2015 And will support intermediate OPNFV project support for Fuel 7.0/OpenStack Kilo
+* 1.2 Service release is scheduled for end Jan 2016 And will support intermediate OPNFV project support for Fuel 7.1/OpenStack Kilo
+* 2.0 Main release is scheduled for mid Mar 2016 And will support OPNFV B-release for Fuel 8.0/OpenStack Liberty, also including a fully supported ci_pipeline dash-board.
 
-* R1: September-October 2015 (Synchronized with OPNFV Arno SR1 release)
-* R2: Feb-Mar 2016 (Synchronized with OPNFV Brahmaputra release)
-
-An indication of road-map items can be found [here](https://github.com/jonasbjurel/OPNFV-Playground/issues).
+An indication of near term road-map items can be found [here](https://github.com/jonasbjurel/OPNFV-Playground/issues).
 
 ## Licence
 Licence terms for this project/repository, but excluding any and all references from this project (in text, automated by programatic code, or otherwise) can be found in the [LICENCE.rst](https://github.com/jonasbjurel/OPNFV-Playground/blob/master/ci_fuel_opnfv/ONBOARDING.rst) file.
