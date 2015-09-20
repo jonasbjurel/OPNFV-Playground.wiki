@@ -10,11 +10,11 @@ RAM and 1TB disk.
 * Stable/1.0 branch has been created - Only 1.0/Arno SR1 reported bugs gets cherry-picked to this branch after having been verified on master.
 * 1.0 release is scheduled for Mid October (2-3 weeks after the OPNFV Arno SR1 release)
 
-**Current status is: FIXED - PENDING CONFIRMATION**
-
-Waiting for confirmation : merged pull request: https://github.com/jonasbjurel/OPNFV-Playground/pull/43 
-
-You should however always be able to run the Arno/SR0 tag. 
+**Current status**
+* CI-Pipeline: Working
+* OPNFV@Fuel master: Unknown
+* OPNFV@Fuel stable/Arno: Unknown
+* OPNFV@Fuel arno.2015.1.0: Working
 
 ## Howto:
 [Howto presentation](https://www.dropbox.com/s/d6rwdf6dmcablfw/Developer-pipeline.pdf?dl=0)
