@@ -50,7 +50,7 @@ RAM and 1TB disk.
 * szilard.cserey@ericsson.com/szilardcserey
 * daniel.smith@ericsson.com/lmcdasm 
 * jose.lausuch@ericsson.com/joselausuch
-* fatih.degirmenci@ericsson.com/
+* fatih.degirmenci@ericsson.com/fdegir
 
 **Project status:** Non official/non commercial/non sponsored
 
