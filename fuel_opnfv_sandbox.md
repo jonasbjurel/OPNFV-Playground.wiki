@@ -1,25 +1,25 @@
 # Fuel@OPNFV developers pipeline
 
-## Brief project description:
+## Brief project description
 This is a lightweight CI-engine (build-/deploy-/verify- engine) for [Fuel@OPNFV](https://wiki.opnfv.org/get_started/fuel_status).
 It requires an Ubuntu 14.04 server/desktop with at least 16 hyper-threads, 32 GByte of 
 RAM and 1TB disk.
 
 ## Status
-**We Are approaching the 1.0 release**
+**We Are approaching the 1.0 release:**
 * Stable/1.0 branch has been created - Only 1.0/Arno SR1 reported bugs gets cherry-picked to this branch after having been verified on master.
 * 1.0 release is scheduled for Mid October (2-3 weeks after the OPNFV Arno SR1 release)
 
-**Current status**
+**Current status:**
 * CI-Pipeline: Working
 * OPNFV@Fuel master: Unknown
 * OPNFV@Fuel stable/Arno: Unknown
 * OPNFV@Fuel arno.2015.1.0: Working
 
-## Howto:
+## Howto
 [Howto presentation](https://www.dropbox.com/s/d6rwdf6dmcablfw/Developer-pipeline.pdf?dl=0)
 
-## Youtube demonstration:
+## Youtube demonstration
 [Part 1](https://www.youtube.com/watch?v=ppnUiiRZNgQ&feature=youtube_gdata)
 
 [Part 2](https://www.youtube.com/watch?v=hl2fjBu_JiA&feature=youtube_gdata)
@@ -34,7 +34,7 @@ RAM and 1TB disk.
 
 [Part 7](https://www.youtube.com/watch?v=KUWukNkPFP4&feature=youtube_gdata)
 
-## Project facts:
+## Project facts
 **Project name:** Simple standalone OPNFV CI engine for Fuel and other OPNFV installers.
 
 **git-repo:** github.com:jonasbjurel/OPNFV-Playground
@@ -50,6 +50,7 @@ RAM and 1TB disk.
 * szilard.cserey@ericsson.com/szilardcserey
 * daniel.smith@ericsson.com/lmcdasm 
 * jose.lausuch@ericsson.com/joselausuch
+* fatih.degirmenci@ericsson.com/
 
 **Project status:** Non official/non commercial/non sponsored
 
