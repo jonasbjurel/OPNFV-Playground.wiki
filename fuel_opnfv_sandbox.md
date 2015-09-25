@@ -14,7 +14,7 @@ RAM and 1TB disk.
 * CI-Pipeline: Working
 * OPNFV@Fuel master: Unknown
 * OPNFV@Fuel stable/Arno: Unknown
-* OPNFV@Fuel arno.2015.1.0: Working
+* OPNFV@Fuel arno.2015.1.0: Working (Test pipeline broken)
 
 ## Howto
 [Howto presentation](https://www.dropbox.com/s/d6rwdf6dmcablfw/Developer-pipeline.pdf?dl=0)
