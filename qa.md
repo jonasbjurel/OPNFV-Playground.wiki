@@ -13,11 +13,11 @@
 
 **Question:** Why isn’t Yardstick part of the test-pipeline?
 
-**Answer:** From B-release and onwards it will be included – help wanted!
+**Answer:** From R1 SR1 and onwards it will be included – help wanted!
 
 **Question:** The dashboard is somewhat flakey why is that?
 
-**Answer:** It is still early and experimental and needs more work – will not make the Arno/SR1 release
+**Answer:** It is still early and experimental and needs more work – it will not be formally included before the R2 release.
 
 **Question:** The dashboard requires apache2 to run as <your user> (security flaw), will that change?
 
