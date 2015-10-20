@@ -12,9 +12,10 @@ RAM and 1TB disk.
 
 **Current status:**
 * CI-Pipeline: Working
-* OPNFV@Fuel master: Generally working (Test pipeline broken)
-* OPNFV@Fuel stable/Arno: Working (Test pipeline broken)
-* OPNFV@Fuel arno.2015.1.0: Working (Test pipeline broken)
+* OPNFV@Fuel master: Generally working
+* OPNFV@Fuel stable/Arno: Generally working
+* OPNFV@Fuel arno.2015.1.0: Working
+* OPNFV@Fuel arno.2015.2.0: Working
 
 ## Howto
 [Howto presentation](https://www.dropbox.com/s/d6rwdf6dmcablfw/Developer-pipeline.pdf?dl=0)
