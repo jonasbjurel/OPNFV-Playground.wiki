@@ -21,16 +21,16 @@ New contributors shall apply by following the guidlines stated in [ONBOARDING.rs
 New projects shall apply by sending a project proposal through a git pull request.
 
 ## Current projects
-###Simple standalone OPNFV CI engine for Fuel@OPNFV
+### Fuel@OPNFV developers pipeline
 
 #### Purpose
-This project aims to develop a simple (for everyone) local CI engine - including:
+This project aims to develop a simple (for everyone) local developers CI engine - including:
 * Upstream source-code clone
 * Source-code build
 * Stack local deployment using nested KVM virtualization
 * OPNFV defined verification runs All of the above using OPNFV upstream functional- and CI code (except Jenkins)
 
-[WIKI](https://github.com/jonasbjurel/OPNFV-Playground/wiki/fuel_opnfv_sandbox)
+[Fuel@OPNFV developers pipeline WIKI](https://github.com/jonasbjurel/OPNFV-Playground/wiki/fuel_opnfv_sandbox)
 
 ## Code of conduct
 To follow the rules of conduct are essential to ensure good and fruitful collaboration:
