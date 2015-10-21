@@ -59,7 +59,7 @@ RAM and 1TB disk.
 1.0 release is scheduled for Mid October 2015 (2-3 weeks after the OPNFV Arno SR1 release)
 
 ## Q&A
-You will find the Q&A session [here](https://github.com/jonasbjurel/OPNFV-Playground/wiki/qa)
+You will find the Q&A session [here](https://github.com/jonasbjurel/OPNFV-Playground/wiki/Q&A)
 
 ## Howto report issues, or express whiches:
 You can report any issues you experience-, or whiches on what you want to see next - [here](https://github.com/jonasbjurel/OPNFV-Playground/issues), but remember that this is a entirely un-sponsored open-source project, and the priorities are set by those who dedicate their spare time on this project, and if you can - why not contribute the fix your self?
