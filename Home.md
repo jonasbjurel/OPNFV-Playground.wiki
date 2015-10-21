@@ -30,6 +30,7 @@ This project aims to develop a simple (for everyone) local developers CI engine 
 * Stack local deployment using nested KVM virtualization
 * OPNFV defined verification runs All of the above using OPNFV upstream functional- and CI code (except Jenkins)
 
+#### References
 [Fuel@OPNFV developers pipeline WIKI](https://github.com/jonasbjurel/OPNFV-Playground/wiki/fuel_opnfv_sandbox)
 
 ## Code of conduct
