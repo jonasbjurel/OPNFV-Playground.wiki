@@ -7,7 +7,7 @@ RAM and 1TB disk.
 
 ## Status
 **Version R1.0.0:**
-* First version of the Fuel@OPNFV developer's pipeline is released, uyou can fetch it from [here!](https://github.com/jonasbjurel/OPNFV-Playground/releases)
+* First version of the Fuel@OPNFV developer's pipeline is released, you can fetch it from [here!](https://github.com/jonasbjurel/OPNFV-Playground/releases)
 * Service release 1 is scheduled for December 2016
 
 **Current status:**
