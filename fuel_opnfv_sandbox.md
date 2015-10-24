@@ -6,9 +6,9 @@ It requires an Ubuntu 14.04 server/desktop with at least 16 hyper-threads, 32 GB
 RAM and 1TB disk.
 
 ## Status
-**We Are approaching the 1.0 release:**
-* Stable/1.0 branch has been created - Only 1.0/Arno SR1 reported bugs gets cherry-picked to this branch after having been verified on master.
-* 1.0 release is scheduled for Mid October (2-3 weeks after the OPNFV Arno SR1 release)
+**Version R1.0.0:**
+* First version of the Fuel@OPNFV developer's pipeline is released, uyou can fetch it from [here!](https://github.com/jonasbjurel/OPNFV-Playground/releases)
+* Service release 1 is scheduled for December 2016
 
 **Current status:**
 * CI-Pipeline: Working
